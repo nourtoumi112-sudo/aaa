@@ -1,0 +1,283 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    line-height: 1.5;
+}
+
+/* En-tete */
+.entete {
+    background-color: #1f5f5b;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.entete h1 {
+    margin: 0 0 6px 0;
+    font-size: 1.8rem;
+}
+
+.entete p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #d7ecea;
+}
+
+/* Conteneur principal */
+.conteneur {
+    max-width: 720px;
+    margin: 26px auto;
+    padding: 0 16px;
+}
+
+/* Barre des categories */
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.btn-categorie {
+    flex: 1 1 130px;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    color: #1f5f5b;
+    border: 2px solid #1f5f5b;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-categorie:hover {
+    background-color: #e6f2f1;
+}
+
+.btn-categorie.actif {
+    background-color: #1f5f5b;
+    color: #ffffff;
+}
+
+/* Cartes */
+.carte-convertisseur,
+.carte-reference {
+    background-color: #ffffff;
+    border: 1px solid #d8dfe4;
+    border-radius: 6px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.2rem;
+    color: #1f5f5b;
+    border-bottom: 1px solid #e7ecef;
+    padding-bottom: 8px;
+}
+
+/* Formulaire */
+.champ-groupe {
+    margin-bottom: 14px;
+}
+
+.champ-groupe label {
+    display: block;
+    font-weight: bold;
+    font-size: 0.92rem;
+    margin-bottom: 6px;
+}
+
+.champ-groupe input[type="text"],
+.champ-groupe select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 1px solid #bcc6ce;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.champ-groupe input[type="text"]:focus,
+.champ-groupe select:focus {
+    outline: none;
+    border-color: #1f5f5b;
+    background-color: #f4fbfa;
+}
+
+/* Disposition des deux selects et du bouton inverser avec Grid */
+.grille-unites {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 12px;
+    align-items: end;
+}
+
+.zone-inverser {
+    margin-bottom: 14px;
+}
+
+.btn-inverser {
+    padding: 10px 14px;
+    font-size: 0.92rem;
+    background-color: #eef3f5;
+    color: #222222;
+    border: 1px solid #bcc6ce;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-inverser:hover {
+    background-color: #dce6ea;
+}
+
+.message-erreur {
+    color: #c0392b;
+    font-size: 0.9rem;
+    margin: 4px 0 12px 0;
+    min-height: 1.2em;
+}
+
+/* Zone resultat */
+.bloc-resultat {
+    background-color: #edf7f6;
+    border-left: 4px solid #1f5f5b;
+    padding: 14px 16px;
+    border-radius: 4px;
+    margin-bottom: 18px;
+}
+
+.etiquette-resultat {
+    display: block;
+    font-size: 0.85rem;
+    color: #4f6b69;
+    margin-bottom: 4px;
+}
+
+.valeur-resultat {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #164441;
+    word-break: break-word;
+}
+
+/* Boutons d'action */
+.boutons-bas {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-principal,
+.btn-secondaire {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-principal {
+    background-color: #1f5f5b;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-principal:hover {
+    background-color: #164441;
+}
+
+.btn-secondaire {
+    background-color: #ffffff;
+    color: #444444;
+    border: 1px solid #bcc6ce;
+}
+
+.btn-secondaire:hover {
+    background-color: #eef2f5;
+}
+
+/* Tableau de reference responsive */
+.table-conteneur {
+    overflow-x: auto;
+}
+
+.table-reference {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.table-reference th,
+.table-reference td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e1e6ea;
+}
+
+.table-reference th {
+    background-color: #1f5f5b;
+    color: #ffffff;
+}
+
+.table-reference tr:nth-child(even) {
+    background-color: #f7f9fa;
+}
+
+.table-reference tbody tr:hover {
+    background-color: #ebf5f4;
+}
+
+.note-taux {
+    margin: 12px 0 0 0;
+    font-size: 0.85rem;
+    color: #666666;
+    font-style: italic;
+}
+
+.cache {
+    display: none;
+}
+
+/* Pied de page */
+.pied-page {
+    text-align: center;
+    padding: 16px;
+    font-size: 0.85rem;
+    color: #666666;
+}
+
+/* Responsive mobile */
+@media screen and (max-width: 600px) {
+    .grille-unites {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .zone-inverser {
+        text-align: center;
+    }
+
+    .btn-inverser {
+        width: 100%;
+    }
+
+    .boutons-bas {
+        flex-direction: column;
+    }
+
+    .btn-principal,
+    .btn-secondaire {
+        width: 100%;
+    }
+}

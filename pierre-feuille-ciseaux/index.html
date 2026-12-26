@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu Pierre - Feuille - Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Pierre - Feuille - Ciseaux</h1>
+        <p>Jouez contre l'ordinateur : le premier a 5 points remporte la partie</p>
+    </header>
+
+    <main class="conteneur">
+        <section class="carte-scores" aria-label="Tableau des scores">
+            <h2>Scores</h2>
+            <div class="grille-scores">
+                <div class="bloc-score">
+                    <span class="label-score">Joueur</span>
+                    <strong id="score-joueur" class="valeur-score">0</strong>
+                </div>
+                <div class="bloc-score">
+                    <span class="label-score">Egalites</span>
+                    <strong id="score-egalite" class="valeur-score">0</strong>
+                </div>
+                <div class="bloc-score">
+                    <span class="label-score">Ordinateur</span>
+                    <strong id="score-ordi" class="valeur-score">0</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="carte-jeu">
+            <h2>Faites votre choix</h2>
+            <div class="boutons-choix">
+                <button type="button" class="btn-choix" data-choix="pierre">
+                    <span class="nom-coup">Pierre</span>
+                    <span class="regle-coup">Bat les ciseaux</span>
+                </button>
+                <button type="button" class="btn-choix" data-choix="feuille">
+                    <span class="nom-coup">Feuille</span>
+                    <span class="regle-coup">Bat la pierre</span>
+                </button>
+                <button type="button" class="btn-choix" data-choix="ciseaux">
+                    <span class="nom-coup">Ciseaux</span>
+                    <span class="regle-coup">Bat la feuille</span>
+                </button>
+            </div>
+
+            <div class="zone-duel">
+                <div class="boite-duel" id="boite-joueur">
+                    <span class="titre-duel">Votre choix</span>
+                    <p id="choix-joueur" class="texte-duel">-</p>
+                </div>
+                <span class="vs">VS</span>
+                <div class="boite-duel" id="boite-ordi">
+                    <span class="titre-duel">Ordinateur</span>
+                    <p id="choix-ordi" class="texte-duel">-</p>
+                </div>
+            </div>
+
+            <p id="resultat-manche" class="resultat-manche">
+                Choisissez Pierre, Feuille ou Ciseaux pour demarrer.
+            </p>
+            <p id="message-fin" class="message-fin cache"></p>
+
+            <div class="zone-actions">
+                <button type="button" id="btn-rejouer" class="btn-rejouer">
+                    Rejouer / Reinitialiser
+                </button>
+            </div>
+        </section>
+
+        <section class="carte-historique">
+            <h2>Historique des manches</h2>
+            <p id="historique-vide" class="historique-vide">
+                Aucune manche jouee pour le moment.
+            </p>
+            <div id="conteneur-historique" class="table-conteneur cache">
+                <table class="table-historique">
+                    <thead>
+                        <tr>
+                            <th>Manche</th>
+                            <th>Joueur</th>
+                            <th>Ordinateur</th>
+                            <th>Resultat</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corps-historique"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>TP Programmation Web - ESEN Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

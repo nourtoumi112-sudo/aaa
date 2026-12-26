@@ -1,0 +1,594 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f5f9;
+    color: #22262e;
+    line-height: 1.6;
+}
+
+/* En-tete et navigation */
+.entete {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #162c48;
+}
+
+.entete-interne {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.menu-nav {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.menu-nav a {
+    color: #dbe6f5;
+    text-decoration: none;
+    font-size: 0.92rem;
+    padding: 4px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-nav a:hover {
+    background-color: #2b4e7c;
+    color: #ffffff;
+}
+
+.btn-theme {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #9ab5d8;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-theme:hover {
+    background-color: #2b4e7c;
+}
+
+/* Conteneur et cartes */
+.conteneur {
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.carte {
+    background-color: #ffffff;
+    border: 1px solid #dce1ea;
+    border-radius: 6px;
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 1.3rem;
+    color: #1e3a5f;
+    border-bottom: 2px solid #e6ebf3;
+    padding-bottom: 8px;
+}
+
+/* Section A propos */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #1e3a5f;
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 4px solid #d5e2f2;
+}
+
+.hero-texte h1 {
+    margin: 0 0 4px 0;
+    font-size: 1.8rem;
+    color: #1e3a5f;
+}
+
+.sous-titre {
+    margin: 0 0 10px 0;
+    font-weight: bold;
+    color: #4a6382;
+}
+
+.bio {
+    margin: 0 0 14px 0;
+}
+
+.infos-rapides {
+    list-style-type: none;
+    margin: 0 0 16px 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-size: 0.92rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn-principal,
+.btn-secondaire {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 18px;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-principal {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-principal:hover {
+    background-color: #142843;
+}
+
+.btn-secondaire {
+    background-color: #ffffff;
+    color: #1e3a5f;
+    border: 1px solid #1e3a5f;
+}
+
+.btn-secondaire:hover {
+    background-color: #e9f0f9;
+}
+
+/* Parcours */
+.grille-parcours {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.bloc-parcours {
+    background-color: #f8fafd;
+    border: 1px solid #e1e7f0;
+    border-top: 3px solid #1e3a5f;
+    border-radius: 5px;
+    padding: 16px;
+}
+
+.periode {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #1e3a5f;
+    background-color: #e3ecf7;
+    padding: 2px 8px;
+    border-radius: 3px;
+    margin-bottom: 8px;
+}
+
+.bloc-parcours h3 {
+    margin: 0 0 4px 0;
+    font-size: 1.02rem;
+}
+
+.lieu {
+    margin: 0 0 8px 0;
+    font-size: 0.88rem;
+    color: #556173;
+    font-style: italic;
+}
+
+.bloc-parcours p:last-child {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Competences */
+.grille-competences {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 24px;
+}
+
+.colonne-competences h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+    color: #2b4e7c;
+}
+
+.item-competence {
+    margin-bottom: 12px;
+}
+
+.entete-barre {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.barre-fond {
+    width: 100%;
+    height: 10px;
+    background-color: #e4e9f2;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.barre-niveau {
+    height: 100%;
+    background-color: #1e3a5f;
+    border-radius: 5px;
+}
+
+.niveau-90 {
+    width: 90%;
+}
+
+.niveau-85 {
+    width: 85%;
+}
+
+.niveau-75 {
+    width: 75%;
+}
+
+.niveau-70 {
+    width: 70%;
+}
+
+.liste-langues {
+    list-style-type: none;
+    margin: 0 0 18px 0;
+    padding: 0;
+}
+
+.liste-langues li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eceff5;
+    font-size: 0.94rem;
+}
+
+.liste-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.badge {
+    background-color: #e7eef8;
+    color: #1e3a5f;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* Projets */
+.filtres-projets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.btn-filtre {
+    background-color: #eef2f8;
+    color: #22262e;
+    border: 1px solid #cad4e2;
+    border-radius: 4px;
+    padding: 7px 14px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-filtre:hover {
+    background-color: #dce5f2;
+}
+
+.btn-filtre.actif {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    border-color: #1e3a5f;
+}
+
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.carte-projet {
+    background-color: #f8fafd;
+    border: 1px solid #dce3ef;
+    border-radius: 5px;
+    padding: 16px;
+    transition: transform 0.2s;
+}
+
+.carte-projet:hover {
+    transform: translateY(-2px);
+}
+
+.tag-projet {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: bold;
+    background-color: #1e3a5f;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 3px;
+    margin-bottom: 8px;
+}
+
+.carte-projet h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.05rem;
+    color: #1e3a5f;
+}
+
+.carte-projet p {
+    margin: 0;
+    font-size: 0.92rem;
+}
+
+/* Formulaire de contact */
+.ligne-champs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.champ-groupe {
+    margin-bottom: 14px;
+}
+
+.champ-groupe label {
+    display: block;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.champ-groupe input,
+.champ-groupe textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    border: 1px solid #bfc9d8;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #22262e;
+}
+
+.champ-groupe input:focus,
+.champ-groupe textarea:focus {
+    outline: none;
+    border-color: #1e3a5f;
+    background-color: #f7faff;
+}
+
+.message-erreur {
+    color: #c0392b;
+    font-size: 0.9rem;
+    margin: 0 0 10px 0;
+    min-height: 1.2em;
+}
+
+.message-succes {
+    background-color: #e6f4ea;
+    color: #1e6b34;
+    border: 1px solid #b7dfc2;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 0.92rem;
+    margin: 0 0 12px 0;
+}
+
+.cache {
+    display: none;
+}
+
+/* Pied de page */
+.pied-page {
+    text-align: center;
+    padding: 18px 16px;
+    font-size: 0.88rem;
+    color: #556173;
+}
+
+.pied-page a {
+    color: #1e3a5f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pied-page a:hover {
+    text-decoration: underline;
+}
+
+/* Mode sombre */
+body.sombre {
+    background-color: #141923;
+    color: #e6eaf2;
+}
+
+body.sombre .entete {
+    background-color: #0e1624;
+    border-bottom-color: #253349;
+}
+
+body.sombre .carte {
+    background-color: #1c2433;
+    border-color: #2c384e;
+}
+
+body.sombre section h2,
+body.sombre .hero-texte h1,
+body.sombre .colonne-competences h3,
+body.sombre .carte-projet h3 {
+    color: #9dc2f0;
+    border-bottom-color: #2c384e;
+}
+
+body.sombre .sous-titre,
+body.sombre .lieu,
+body.sombre .pied-page {
+    color: #aab6c8;
+}
+
+body.sombre .bloc-parcours,
+body.sombre .carte-projet {
+    background-color: #222c3d;
+    border-color: #32405a;
+}
+
+body.sombre .periode,
+body.sombre .badge {
+    background-color: #2a3b57;
+    color: #d6e6fa;
+}
+
+body.sombre .barre-fond {
+    background-color: #2d394e;
+}
+
+body.sombre .barre-niveau {
+    background-color: #5a93d8;
+}
+
+body.sombre .liste-langues li {
+    border-bottom-color: #2c384e;
+}
+
+body.sombre .btn-filtre {
+    background-color: #243044;
+    color: #e6eaf2;
+    border-color: #394a66;
+}
+
+body.sombre .btn-filtre.actif {
+    background-color: #5a93d8;
+    color: #0e1624;
+    border-color: #5a93d8;
+}
+
+body.sombre .btn-secondaire {
+    background-color: transparent;
+    color: #9dc2f0;
+    border-color: #9dc2f0;
+}
+
+body.sombre .champ-groupe input,
+body.sombre .champ-groupe textarea {
+    background-color: #151c28;
+    color: #e6eaf2;
+    border-color: #394a66;
+}
+
+body.sombre .pied-page a {
+    color: #9dc2f0;
+}
+
+/* Reduction des animations */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .carte-projet,
+    .btn-principal,
+    .btn-secondaire {
+        transition: none;
+    }
+}
+
+/* Responsive mobile */
+@media screen and (max-width: 760px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .infos-rapides,
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .grille-parcours,
+    .grille-competences,
+    .grille-projets,
+    .ligne-champs {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .entete-interne {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-nav {
+        justify-content: center;
+    }
+
+    .hero-actions a,
+    #form-contact .btn-principal {
+        width: 100%;
+        text-align: center;
+    }
+}

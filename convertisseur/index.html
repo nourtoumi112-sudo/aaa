@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'unites et devises</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Convertisseur universel</h1>
+        <p>Longueur, masse, temperature et devises</p>
+    </header>
+
+    <main class="conteneur">
+        <nav class="categories" aria-label="Categories de conversion">
+            <button type="button" class="btn-categorie actif" data-categorie="longueur">Longueur</button>
+            <button type="button" class="btn-categorie" data-categorie="masse">Masse</button>
+            <button type="button" class="btn-categorie" data-categorie="temperature">Temperature</button>
+            <button type="button" class="btn-categorie" data-categorie="devises">Devises</button>
+        </nav>
+
+        <section class="carte-convertisseur">
+            <h2 id="titre-categorie">Conversion de longueur</h2>
+
+            <form id="form-conversion" novalidate>
+                <div class="champ-groupe">
+                    <label for="valeur">Valeur a convertir :</label>
+                    <input type="text" id="valeur" inputmode="decimal" placeholder="Ex : 25" autocomplete="off">
+                </div>
+
+                <div class="grille-unites">
+                    <div class="champ-groupe">
+                        <label for="unite-depart">Unite de depart :</label>
+                        <select id="unite-depart"></select>
+                    </div>
+
+                    <div class="zone-inverser">
+                        <button type="button" id="btn-inverser" class="btn-inverser" title="Inverser les unites">
+                            Inverser
+                        </button>
+                    </div>
+
+                    <div class="champ-groupe">
+                        <label for="unite-arrivee">Unite d'arrivee :</label>
+                        <select id="unite-arrivee"></select>
+                    </div>
+                </div>
+
+                <p id="message-erreur" class="message-erreur"></p>
+
+                <div class="bloc-resultat">
+                    <span class="etiquette-resultat">Resultat :</span>
+                    <p id="resultat" class="valeur-resultat">--</p>
+                </div>
+
+                <div class="boutons-bas">
+                    <button type="submit" id="btn-convertir" class="btn-principal">Convertir</button>
+                    <button type="button" id="btn-reinitialiser" class="btn-secondaire">Reinitialiser</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="carte-reference">
+            <h2>Reperes utiles</h2>
+            <div class="table-conteneur">
+                <table class="table-reference">
+                    <thead>
+                        <tr>
+                            <th>Unite</th>
+                            <th>Equivalence</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corps-tableau"></tbody>
+                </table>
+            </div>
+            <p id="note-taux" class="note-taux cache">
+                Note : les taux de change affiches sont indicatifs.
+            </p>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>TP Programmation Web - ESEN Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

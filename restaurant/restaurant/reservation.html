@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Réservez votre table chez Notre Maison.">
+  <title>Notre Maison | Réservation</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Notre <span>Maison</span></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation">☰</button>
+    <nav class="navigation" id="navigation">
+      <a href="index.html">Accueil</a><a href="menu.html">Notre menu</a>
+      <a href="index.html#apropos">À propos</a><a class="nav-reservation active" href="reservation.html">Réserver</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <p class="eyebrow">Un moment à partager</p>
+      <h1>Réservez votre table</h1>
+      <p>Nous serons ravis de vous accueillir.</p>
+    </section>
+    <section class="reservation-layout section">
+      <div class="reservation-info">
+        <p class="eyebrow">Notre Maison</p>
+        <h2>Préparons votre visite.</h2>
+        <p>Remplissez le formulaire et indiquez les informations de votre réservation. Les champs marqués d’un astérisque sont obligatoires.</p>
+        <div class="info-line"><strong>Horaires</strong><span>Été : 12h–00h<br>Hiver : 12h–22h</span></div>
+        <div class="info-line"><strong>Contact</strong><span>Téléphone : 22457888<br>Adresse : La marsa</span></div>
+      </div>
+
+      <form class="reservation-form" id="reservation-form" novalidate>
+        <h2>Votre réservation</h2>
+        <div class="form-row">
+          <div class="form-group"><label for="fullname">Nom et prénom *</label><input id="fullname" name="fullname" type="text" placeholder="Votre nom complet" required minlength="3"></div>
+          <div class="form-group"><label for="phone">Téléphone *</label><input id="phone" name="phone" type="tel" placeholder="Ex. 22123456" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="date">Date *</label><input id="date" name="date" type="date" required></div>
+          <div class="form-group"><label for="time">Heure *</label><input id="time" name="time" type="time" required></div>
+        </div>
+        <div class="form-group"><label for="people">Nombre de personnes *</label><select id="people" name="people" required><option value="">Choisir</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+        <div class="form-group"><label for="message">Message (facultatif)</label><textarea id="message" name="message" rows="4" placeholder="Une demande particulière ?"></textarea></div>
+        <button class="button button-primary submit-button" type="submit">Confirmer la demande</button>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <p class="form-disclaimer">Démo pédagogique : ce formulaire vérifie les informations dans le navigateur. Il n'envoie pas réellement de réservation au restaurant.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="logo footer-logo" href="index.html">Notre <span>Maison</span></a><p>Adresse : à compléter · Téléphone : à compléter</p><p>Été : 12h–00h · Hiver : 12h–22h</p><small>© 2026 Notre Maison – Tous droits réservés.</small></footer>
+</body>
+</html>

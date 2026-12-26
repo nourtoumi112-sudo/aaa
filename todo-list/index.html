@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Gestion de tâches</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Ma To-Do List</h1>
+        <p>Organisez vos tâches au quotidien</p>
+    </header>
+
+    <main class="conteneur">
+        <section class="bloc-ajout">
+            <h2>Nouvelle tâche</h2>
+            <form id="form-tache">
+                <label for="champ-tache">Description de la tâche :</label>
+                <div class="ligne-formulaire">
+                    <input type="text" id="champ-tache" placeholder="Ex : Réviser le cours de JavaScript" autocomplete="off">
+                    <button type="submit" id="btn-ajouter">Ajouter</button>
+                </div>
+                <p id="message-erreur" class="message-erreur"></p>
+            </form>
+        </section>
+
+        <section class="bloc-liste">
+            <h2>Liste des tâches</h2>
+
+            <div class="barre-outils">
+                <nav class="filtres" aria-label="Filtrer les tâches">
+                    <button type="button" class="btn-filtre actif" data-filtre="toutes">Toutes</button>
+                    <button type="button" class="btn-filtre" data-filtre="actives">Actives</button>
+                    <button type="button" class="btn-filtre" data-filtre="terminees">Terminées</button>
+                </nav>
+                <p id="compteur" class="compteur">0 tâche restante</p>
+            </div>
+
+            <ul id="liste-taches" class="liste-taches"></ul>
+            <p id="message-vide" class="message-vide">Aucune tâche enregistrée pour le moment.</p>
+
+            <div class="zone-actions-bas">
+                <button type="button" id="btn-effacer-terminees" class="btn-effacer cache">
+                    Supprimer les tâches terminées
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>TP Programmation Web - ESEN Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV et Portfolio - Etudiant ESEN Manouba</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <div class="entete-interne">
+            <a href="#apropos" class="logo">Mon Portfolio</a>
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul class="menu-nav">
+                    <li><a href="#apropos">A propos</a></li>
+                    <li><a href="#parcours">Parcours</a></li>
+                    <li><a href="#competences">Competences</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="btn-theme" class="btn-theme">Mode sombre</button>
+        </div>
+    </header>
+
+    <main class="conteneur">
+        <section id="apropos" class="carte hero">
+            <div class="avatar" aria-hidden="true">NT</div>
+            <div class="hero-texte">
+                <h1>NOUR ESLEM TOUMI</h1>
+                <p class="sous-titre">Etudiant en Business Computing - ESEN Manouba</p>
+                <p class="bio">
+                    Passionne par le developpement web et les technologies numeriques, je concois des sites
+                    clairs, accessibles et adaptes aux mobiles. Je suis actuellement a la recherche d'un stage
+                    d'ete en developpement front-end.
+                </p>
+                <ul class="infos-rapides">
+                    <li><strong>Ville :</strong> Manouba, Tunisie</li>
+                    <li><strong>Email :</strong> noureleslem.toumi@esen.tn</li>
+                    <li><strong>Disponibilite :</strong> Stage d'ete</li>
+                </ul>
+                <div class="hero-actions">
+                    <a href="#projets" class="btn-principal">Voir mes projets</a>
+                    <a href="#contact" class="btn-secondaire">Me contacter</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="parcours" class="carte">
+            <h2>Formation et parcours</h2>
+            <div class="grille-parcours">
+                <article class="bloc-parcours">
+                    <span class="periode">2024 - Present</span>
+                    <h3>Licence en Business Computing</h3>
+                    <p class="lieu">Ecole Superieure d'Economie Numerique (ESEN), Manouba</p>
+                    <p>
+                        Cours suivis : Programmation Web (HTML5, CSS3, JavaScript), Algorithmique,
+                        Bases de donnees SQL, Gestion de projet.
+                    </p>
+                </article>
+                <article class="bloc-parcours">
+                    <span class="periode">2024</span>
+                    <h3>Baccalaureat Sciences de l'Informatique</h3>
+                    <p class="lieu">Lycee secondaire, Tunisie</p>
+                    <p>
+                        Obtention du baccalaureat avec mention bien. Initiation a la programmation Python,
+                        aux bases de donnees et a la creation de pages web.5 langues(esp,coreen,ang,fr,ar)
+                    </p>
+                </article>
+                <article class="bloc-parcours">
+                    <span class="periode">2025 - Present</span>
+                    <h3>Membre actif - Club Informatique</h3>
+                    <p class="lieu">ESEN Manouba</p>
+                    <p>
+                        Participation a des ateliers pratiques sur Git, GitHub Pages et le design
+                        responsive, et entraide entre etudiants lors des mini-projets.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="competences" class="carte">
+            <h2>Competences</h2>
+            <div class="grille-competences">
+                <div class="colonne-competences">
+                    <h3>Developpement et outils</h3>
+                    <div class="item-competence">
+                        <div class="entete-barre">
+                            <span>HTML5 semantique</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="barre-fond"><div class="barre-niveau niveau-90"></div></div>
+                    </div>
+                    <div class="item-competence">
+                        <div class="entete-barre">
+                            <span>CSS(Flexbox, Grid, Responsive)</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="barre-fond"><div class="barre-niveau niveau-85"></div></div>
+                    </div>
+                    <div class="item-competence">
+                        <div class="entete-barre">
+                            <span>JavaScript </span>
+                            <span>75%</span>
+                        </div>
+                        <div class="barre-fond"><div class="barre-niveau niveau-75"></div></div>
+                    </div>
+                    <div class="item-competence">
+                        <div class="entete-barre">
+                            <span>SQL et Bases de donnees</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="barre-fond"><div class="barre-niveau niveau-70"></div></div>
+                    </div>
+                    <div class="item-competence">
+                        <div class="entete-barre">
+                            <span>Git et GitHub</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="barre-fond"><div class="barre-niveau niveau-75"></div></div>
+                    </div>
+                </div>
+
+                <div class="colonne-competences">
+                    <h3>Langues et qualites</h3>
+                    <ul class="liste-langues">
+                        <li><strong>Arabe :</strong> Langue maternelle</li>
+                        <li><strong>Francais,Anglais :</strong> Courant</li>
+                        <li><strong>coreen,espagnol :</strong> Intermediaire avance</li>
+                    </ul>
+                    <h3>Qualites personnelles</h3>
+                    <div class="liste-badges">
+                        <span class="badge">Travail en equipe</span>
+                        <span class="badge">Rigueur</span>
+                        <span class="badge">Autonomie</span>
+                        <span class="badge">Curiosite technique</span>
+                        <span class="badge">Gestion du temps</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="carte">
+            <h2>Mes projets realises</h2>
+            <div class="filtres-projets" role="group" aria-label="Filtrer les projets">
+                <button type="button" class="btn-filtre actif" data-filtre="tous">Tous</button>
+                <button type="button" class="btn-filtre" data-filtre="html-css">HTML / CSS</button>
+                <button type="button" class="btn-filtre" data-filtre="javascript">JavaScript</button>
+            </div>
+
+            <div class="grille-projets">
+                <article class="carte-projet" data-categorie="html-css">
+                    <span class="tag-projet">HTML / CSS</span>
+                    <h3>Site vitrine de restaurant</h3>
+                    <p>
+                        Site complet avec menu structure, galerie de plats, horaires d'ouverture et
+                        formulaire de reservation responsive.
+                    </p>
+                </article>
+
+                <article class="carte-projet" data-categorie="javascript">
+                    <span class="tag-projet">JavaScript</span>
+                    <h3>Application To-Do List</h3>
+                    <p>
+                        Gestionnaire de taches interactif avec ajout, modification, filtres par statut
+                        et sauvegarde automatique dans localStorage.
+                    </p>
+                </article>
+
+                <article class="carte-projet" data-categorie="javascript">
+                    <span class="tag-projet">JavaScript</span>
+                    <h3>Convertisseur d'unites et devises</h3>
+                    <p>
+                        Outil de conversion instantanee pour longueur, masse, temperature et devises
+                        avec inversion des unites et tableau de reperes.
+                    </p>
+                </article>
+
+                <article class="carte-projet" data-categorie="javascript">
+                    <span class="tag-projet">JavaScript</span>
+                    <h3>Jeu Pierre - Feuille - Ciseaux</h3>
+                    <p>
+                        Jeu contre l'ordinateur en 5 points avec suivi des scores, animations CSS et
+                        historique complet des manches.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="carte">
+            <h2>Me contacter</h2>
+            <form id="form-contact" novalidate>
+                <div class="ligne-champs">
+                    <div class="champ-groupe">
+                        <label for="nom">Nom complet :</label>
+                        <input type="text" id="nom" placeholder="Votre nom" autocomplete="name">
+                    </div>
+                    <div class="champ-groupe">
+                        <label for="email">Adresse email :</label>
+                        <input type="email" id="email" placeholder="exemple@mail.com" autocomplete="email">
+                    </div>
+                </div>
+
+                <div class="champ-groupe">
+                    <label for="sujet">Sujet :</label>
+                    <input type="text" id="sujet" placeholder="Ex : Proposition de stage">
+                </div>
+
+                <div class="champ-groupe">
+                    <label for="message">Message :</label>
+                    <textarea id="message" rows="4" placeholder="Ecrivez votre message ici..."></textarea>
+                </div>
+
+                <p id="message-erreur" class="message-erreur"></p>
+                <p id="message-succes" class="message-succes cache"></p>
+
+                <button type="submit" class="btn-principal">Envoyer le message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>TP Programmation Web - ESEN Manouba | <a href="#apropos">Retour en haut</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
